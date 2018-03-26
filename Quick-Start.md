@@ -1,4 +1,3 @@
-# Quick Start
 Starting with laravel-authorization is as simple as extending the `User` model that provides the package or implement the `Authorizable` interface:
 ``` php
 use Enea\Authorization\Models\User as Authorizable;
