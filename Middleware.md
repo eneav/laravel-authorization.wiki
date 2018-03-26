@@ -1,4 +1,3 @@
-# Middleware
 To use the available middleware, you must configure them in your [kernel](https://github.com/eneav/laravel-authorization-example/blob/master/app/Http/Kernel.php#L64-L65) file:
 
 ```php
